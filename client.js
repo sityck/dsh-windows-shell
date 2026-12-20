@@ -1,6 +1,6 @@
-// @local/cmder-terminal — web client: terminal panel for composer dock + right sidebar tab.
+// dsh-windows-shell — web client: terminal panel for composer dock + right sidebar tab.
 window.__ModuleLoader__.load({
-  id: '@local/cmder-terminal',
+  id: 'dsh-windows-shell',
   factory(require) {
     const React = require('react');
     const { useState, useEffect, useRef, useCallback } = React;
@@ -399,7 +399,7 @@ window.__ModuleLoader__.load({
         }));
 
         ctx.effect(() => ctx.sidebarRightTabs.register({
-          id: '@local/cmder-terminal',
+          id: 'dsh-windows-shell',
           kind: 'cmder',
           priority: 'extension',
           title: () => locale('tabTitle'),
@@ -417,7 +417,7 @@ window.__ModuleLoader__.load({
         };
 
         ctx.slots.inject('sidebar.right.pane.tab', () => ctx.slots.register(
-          { name: 'sidebar.right.pane.tab', key: '@local/cmder-terminal', locale: NS },
+          { name: 'sidebar.right.pane.tab', key: 'dsh-windows-shell', locale: NS },
           SidebarBody,
         ));
 
