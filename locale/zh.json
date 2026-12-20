@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cmder 终端",
+    "description": "在 DSH 内直接执行本机 shell 命令（cmder 风格）",
+    "detail": "cmder-terminal"
+  }
+}

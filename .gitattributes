@@ -1,0 +1,5 @@
+# 仓库内统一 LF,防止 bash 脚本被 CRLF 破坏
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary
+*.svg text

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cmder Terminal",
+    "description": "Run local shell commands (cmder) directly inside DSH",
+    "detail": "cmder-terminal"
+  }
+}

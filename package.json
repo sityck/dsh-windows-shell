@@ -1,0 +1,35 @@
+{
+  "name": "dsh-windows-shell",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "pty-worker.mjs",
+    "shell-profile.sh",
+    "client.js",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "DETAIL.md",
+    "cordis.patch.yml"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "description": "Cmder-style terminal panel for DSH: run local shell commands below the composer or in the right sidebar（在 DSH 窗口内直接执行本机 shell 命令的终端面板）",
+  "license": "MIT"
+}
