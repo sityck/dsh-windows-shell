@@ -62,9 +62,10 @@ window.__ModuleLoader__.load({
 
     function getPlace() {
       try {
-        return localStorage.getItem(PLACE_KEY) === 'sidebar' ? 'sidebar' : 'dock';
+        const v = localStorage.getItem(PLACE_KEY);
+        return v === 'sidebar' ? 'sidebar' : v === 'dock' ? 'dock' : 'collapsed';
       } catch {
-        return 'dock';
+        return 'collapsed';
       }
     }
     function setPlace(place) {
